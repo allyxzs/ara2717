@@ -1,0 +1,19 @@
+# ARA 2717 — Wildlife Chronicler · Reptiles
+# Local-first: keep chronicles, photos and exports out of git
+*.local
+*.export.json
+chronicles/
+field-notes/
+photos/
+*.gpx
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
